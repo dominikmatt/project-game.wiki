@@ -1,9 +1,9 @@
 # WorkerManagerService
 
-##### create Worker
+#### create Worker
 - Create Worker-Script in ```/js/worker/``` like ```example.js```.
 
-##### get worker
+#### get worker
 This will create a new Worker, if it does not yet exist.
 ```example```-Worker will call script ```/dist/worker/example.js```. (Be careful with your key)
 
@@ -11,7 +11,7 @@ This will create a new Worker, if it does not yet exist.
 let exampleWorker = WorkerManagerService.getWorker('example');
 ```
 
-#### send a event
+### send a event
 Post will return a Promise, so that this works look at ```postMessage``` in ```implement a worker```
 ```
 this.mapWorker
@@ -23,8 +23,7 @@ this.mapWorker
             });
 ```
 
-
-#### implement a worker
+### implement a worker
 ```
 self.addEventListener('message', function(event) {
     let [eventKey, options] = event.data;
