@@ -8,6 +8,8 @@ This will create a new Worker, if it does not yet exist.
 ```example```-Worker will call script ```/dist/worker/example.js```. (Be careful with your key)
 
 ```
+import WorkerManagerService from './Services/WorkerManagerService.js';
+
 let exampleWorker = WorkerManagerService.getWorker('example');
 ```
 
