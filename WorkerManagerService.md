@@ -1,9 +1,9 @@
 # WorkerManagerService
 
-#### create Worker
+### create Worker
 - Create Worker-Script in ```/js/worker/``` like ```example.js```.
 
-#### get worker
+### get worker
 This will create a new Worker, if it does not yet exist.
 ```example```-Worker will call script ```/dist/worker/example.js```. (Be careful with your key)
 
