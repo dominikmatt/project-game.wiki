@@ -26,6 +26,8 @@ this.mapWorker
 ```
 
 ### implement a worker
+In this Dokumentation it will be ```example.js```
+
 ```js
 self.addEventListener('message', function(event) {
     let [eventKey, options] = event.data;
