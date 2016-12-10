@@ -1,8 +1,15 @@
+# Setup
+Run:
+```bash
+yarn install
+```
+
+
 # Start Development
 
 #### Start node server
 ```bash
-node server.js
+node server/index.js
 ```
 
 #### Start gulp 
